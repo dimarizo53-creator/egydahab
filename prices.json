@@ -96,11 +96,11 @@
     "SAR": "nbe",
     "TRY": "frankfurter"
   },
-  "goldSilverUpdatedAt": "2026-12-20T20:45:16.327Z",
-  "currenciesUpdatedAt": "2026-12-20T20:45:17.290Z",
+  "goldSilverUpdatedAt": "2026-12-20T23:51:39.244Z",
+  "currenciesUpdatedAt": "2026-12-20T23:51:39.943Z",
   "goldSilverStatus": "live",
   "currenciesStatus": "live",
-  "lastRunAt": "2026-12-20T20:45:18.775Z",
+  "lastRunAt": "2026-12-20T23:51:41.306Z",
   "note": "Seed data confirmed directly from market.isagha.com/prices/eg and egrates.com/en/banks/4 (National Bank of Egypt rates) on 2026-07-22. Switched currency source from CBE (blocked by their firewall, confirmed unusable) to NBE via egrates.com (verified real, working). Will be overwritten by the first GitHub Actions run.",
   "previousGold": {
     "k18": {
@@ -287,7 +287,7 @@
       "TRY": "frankfurter",
       "CHF": "frankfurter"
     },
-    "currenciesUpdatedAt": "2026-12-20T20:45:18.452Z",
+    "currenciesUpdatedAt": "2026-12-20T23:51:41.114Z",
     "currenciesStatus": "live",
     "silver": {
       "s999": {
@@ -304,12 +304,12 @@
         "sell": 3.7499531255859297
       },
       "EUR": {
-        "buy": 4.015902975784105,
-        "sell": 4.015902975784105
+        "buy": 4.015741707493374,
+        "sell": 4.015741707493374
       },
       "GBP": {
-        "buy": 4.7993856786331355,
-        "sell": 4.7993856786331355
+        "buy": 4.799155348658636,
+        "sell": 4.799155348658636
       },
       "EGP": {
         "buy": 0.06926886710767845,
@@ -344,8 +344,8 @@
         "sell": 0.013538394887902089
       },
       "AUD": {
-        "buy": 2.418321201421973,
-        "sell": 2.418321201421973
+        "buy": 2.418379685610641,
+        "sell": 2.418379685610641
       },
       "LYD": {
         "buy": 0.5739539688916949,

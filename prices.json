@@ -96,32 +96,32 @@
     "SAR": "nbe",
     "TRY": "frankfurter"
   },
-  "goldSilverUpdatedAt": "2026-12-26T19:47:59.150Z",
-  "currenciesUpdatedAt": "2026-12-26T19:47:59.993Z",
+  "goldSilverUpdatedAt": "2026-12-26T23:09:14.840Z",
+  "currenciesUpdatedAt": "2026-12-26T23:09:15.690Z",
   "goldSilverStatus": "live",
   "currenciesStatus": "live",
-  "lastRunAt": "2026-12-26T19:48:01.022Z",
+  "lastRunAt": "2026-12-26T23:09:16.818Z",
   "note": "Seed data confirmed directly from market.isagha.com/prices/eg and egrates.com/en/banks/4 (National Bank of Egypt rates) on 2026-07-22. Switched currency source from CBE (blocked by their firewall, confirmed unusable) to NBE via egrates.com (verified real, working). Will be overwritten by the first GitHub Actions run.",
   "previousGold": {
     "k18": {
-      "sell": 4830,
-      "buy": 4787.25
+      "sell": 4825.75,
+      "buy": 4782.75
     },
     "k21": {
-      "sell": 5635,
-      "buy": 5585
+      "sell": 5630,
+      "buy": 5580
     },
     "k22": {
-      "sell": 5903.25,
-      "buy": 5851
+      "sell": 5898,
+      "buy": 5845.75
     },
     "k24": {
-      "sell": 6440,
-      "buy": 6382.75
+      "sell": 6434.25,
+      "buy": 6377.25
     },
     "goldPound": {
-      "sell": 45080,
-      "buy": 44680
+      "sell": 45040,
+      "buy": 44640
     }
   },
   "previousSilver": {},
@@ -287,7 +287,7 @@
       "TRY": "frankfurter",
       "CHF": "frankfurter"
     },
-    "currenciesUpdatedAt": "2026-12-26T19:48:00.757Z",
+    "currenciesUpdatedAt": "2026-12-26T23:09:16.566Z",
     "currenciesStatus": "live",
     "silver": {
       "s999": {

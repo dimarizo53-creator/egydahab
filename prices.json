@@ -1,24 +1,24 @@
 {
   "gold": {
     "k18": {
-      "sell": 4825.75,
-      "buy": 4782.75
+      "sell": 4830,
+      "buy": 4787.25
     },
     "k21": {
-      "sell": 5630,
-      "buy": 5580
+      "sell": 5635,
+      "buy": 5585
     },
     "k22": {
-      "sell": 5898,
-      "buy": 5845.75
+      "sell": 5903.25,
+      "buy": 5851
     },
     "k24": {
-      "sell": 6434.25,
-      "buy": 6377.25
+      "sell": 6440,
+      "buy": 6382.75
     },
     "goldPound": {
-      "sell": 45040,
-      "buy": 44640
+      "sell": 45080,
+      "buy": 44680
     }
   },
   "silver": {},
@@ -76,8 +76,8 @@
       "sell": 14.379
     },
     "TRY": {
-      "buy": 1.0449102422101941,
-      "sell": 1.0449102422101941
+      "buy": 1.0448556531915116,
+      "sell": 1.0448556531915116
     }
   },
   "currencySources": {
@@ -96,32 +96,32 @@
     "SAR": "nbe",
     "TRY": "frankfurter"
   },
-  "goldSilverUpdatedAt": "2026-12-26T09:47:10.879Z",
-  "currenciesUpdatedAt": "2026-12-26T09:47:11.675Z",
+  "goldSilverUpdatedAt": "2026-12-26T15:56:36.069Z",
+  "currenciesUpdatedAt": "2026-12-26T15:56:37.103Z",
   "goldSilverStatus": "live",
   "currenciesStatus": "live",
-  "lastRunAt": "2026-12-26T09:47:12.732Z",
+  "lastRunAt": "2026-12-26T15:56:38.396Z",
   "note": "Seed data confirmed directly from market.isagha.com/prices/eg and egrates.com/en/banks/4 (National Bank of Egypt rates) on 2026-07-22. Switched currency source from CBE (blocked by their firewall, confirmed unusable) to NBE via egrates.com (verified real, working). Will be overwritten by the first GitHub Actions run.",
   "previousGold": {
     "k18": {
-      "sell": 4830,
-      "buy": 4787.25
+      "sell": 4825.75,
+      "buy": 4782.75
     },
     "k21": {
-      "sell": 5635,
-      "buy": 5585
+      "sell": 5630,
+      "buy": 5580
     },
     "k22": {
-      "sell": 5903.25,
-      "buy": 5851
+      "sell": 5898,
+      "buy": 5845.75
     },
     "k24": {
-      "sell": 6440,
-      "buy": 6382.75
+      "sell": 6434.25,
+      "buy": 6377.25
     },
     "goldPound": {
-      "sell": 45080,
-      "buy": 44680
+      "sell": 45040,
+      "buy": 44640
     }
   },
   "previousSilver": {},
@@ -167,8 +167,8 @@
       "sell": 173.94
     },
     "LYD": {
-      "buy": 8.240626287597857,
-      "sell": 8.240626287597857
+      "buy": 8.241305422778968,
+      "sell": 8.241305422778968
     },
     "QAR": {
       "buy": 13.662,
@@ -179,8 +179,8 @@
       "sell": 14.379
     },
     "TRY": {
-      "buy": 1.0450412791305257,
-      "sell": 1.0450412791305257
+      "buy": 1.0449102422101941,
+      "sell": 1.0449102422101941
     }
   },
   "saudi": {
@@ -209,6 +209,96 @@
     "goldUpdatedAt": "2026-07-31T00:00:00.000Z",
     "goldStatus": "stale_fallback",
     "currencies": {
+      "USD": {
+        "buy": 3.7499531255859297,
+        "sell": 3.7499531255859297
+      },
+      "EUR": {
+        "buy": 4.0094623311014,
+        "sell": 4.0094623311014
+      },
+      "GBP": {
+        "buy": 4.794783275795934,
+        "sell": 4.794783275795934
+      },
+      "EGP": {
+        "buy": 0.06958700114818551,
+        "sell": 0.06958700114818551
+      },
+      "AED": {
+        "buy": 1.0211062665291577,
+        "sell": 1.0211062665291577
+      },
+      "KWD": {
+        "buy": 12.0515323523386,
+        "sell": 12.0515323523386
+      },
+      "BHD": {
+        "buy": 9.97307270370001,
+        "sell": 9.97307270370001
+      },
+      "QAR": {
+        "buy": 1.0302162423892776,
+        "sell": 1.0302162423892776
+      },
+      "JOD": {
+        "buy": 5.289046384936796,
+        "sell": 5.289046384936796
+      },
+      "INR": {
+        "buy": 0.040415471042315,
+        "sell": 0.040415471042315
+      },
+      "PKR": {
+        "buy": 0.013541144768378718,
+        "sell": 0.013541144768378718
+      },
+      "AUD": {
+        "buy": 2.4412274491614383,
+        "sell": 2.4412274491614383
+      },
+      "LYD": {
+        "buy": 0.5734931467568962,
+        "sell": 0.5734931467568962
+      },
+      "TRY": {
+        "buy": 0.07270876504162577,
+        "sell": 0.07270876504162577
+      },
+      "CHF": {
+        "buy": 4.337077677061196,
+        "sell": 4.337077677061196
+      }
+    },
+    "currencySources": {
+      "USD": "frankfurter",
+      "EUR": "frankfurter",
+      "GBP": "frankfurter",
+      "EGP": "frankfurter",
+      "AED": "frankfurter",
+      "KWD": "frankfurter",
+      "BHD": "frankfurter",
+      "QAR": "frankfurter",
+      "JOD": "frankfurter",
+      "INR": "frankfurter",
+      "PKR": "frankfurter",
+      "AUD": "frankfurter",
+      "LYD": "frankfurter",
+      "TRY": "frankfurter",
+      "CHF": "frankfurter"
+    },
+    "currenciesUpdatedAt": "2026-12-26T15:56:38.096Z",
+    "currenciesStatus": "live",
+    "silver": {
+      "s999": {
+        "buy": 6.93,
+        "sell": 9.25
+      }
+    },
+    "silverUpdatedAt": "2026-08-02T06:01:02.000Z",
+    "silverStatus": "stale_fallback",
+    "note": "Saudi gold confirmed directly from sa-goldprice.com on 2026-07-31. Saudi currencies (15 codes, incl. AUD/LYD/TRY/CHF for the upcoming other-currencies page; PHP removed per request) seeded from Frankfurter (base=USD, cross-computed to SAR), confirmed directly against the live API on 2026-08-02 — SAR/USD landed exactly on the real-world 3.75 peg. No scrapeable Saudi bank buy/sell aggregator found yet (SAMA's own rate page is a JS app, like NBE's site), so buy=sell for now, same as Egypt's own Frankfurter fallback tier. Saudi silver (999, per gram) confirmed directly from saudigoldprice.com/silverprice/ on 2026-08-02, using its bullion buy-new/resale rows for a real distinct buy/sell spread, cross-checked against the page's own separate summary row for the same purity. Will be overwritten by the first GitHub Actions run.",
+    "previousCurrencies": {
       "USD": {
         "buy": 3.7499531255859297,
         "sell": 3.7499531255859297
@@ -268,96 +358,6 @@
       "CHF": {
         "buy": 4.336325397857855,
         "sell": 4.336325397857855
-      }
-    },
-    "currencySources": {
-      "USD": "frankfurter",
-      "EUR": "frankfurter",
-      "GBP": "frankfurter",
-      "EGP": "frankfurter",
-      "AED": "frankfurter",
-      "KWD": "frankfurter",
-      "BHD": "frankfurter",
-      "QAR": "frankfurter",
-      "JOD": "frankfurter",
-      "INR": "frankfurter",
-      "PKR": "frankfurter",
-      "AUD": "frankfurter",
-      "LYD": "frankfurter",
-      "TRY": "frankfurter",
-      "CHF": "frankfurter"
-    },
-    "currenciesUpdatedAt": "2026-12-26T09:47:12.500Z",
-    "currenciesStatus": "live",
-    "silver": {
-      "s999": {
-        "buy": 6.93,
-        "sell": 9.25
-      }
-    },
-    "silverUpdatedAt": "2026-08-02T06:01:02.000Z",
-    "silverStatus": "stale_fallback",
-    "note": "Saudi gold confirmed directly from sa-goldprice.com on 2026-07-31. Saudi currencies (15 codes, incl. AUD/LYD/TRY/CHF for the upcoming other-currencies page; PHP removed per request) seeded from Frankfurter (base=USD, cross-computed to SAR), confirmed directly against the live API on 2026-08-02 — SAR/USD landed exactly on the real-world 3.75 peg. No scrapeable Saudi bank buy/sell aggregator found yet (SAMA's own rate page is a JS app, like NBE's site), so buy=sell for now, same as Egypt's own Frankfurter fallback tier. Saudi silver (999, per gram) confirmed directly from saudigoldprice.com/silverprice/ on 2026-08-02, using its bullion buy-new/resale rows for a real distinct buy/sell spread, cross-checked against the page's own separate summary row for the same purity. Will be overwritten by the first GitHub Actions run.",
-    "previousCurrencies": {
-      "USD": {
-        "buy": 3.7499531255859297,
-        "sell": 3.7499531255859297
-      },
-      "EUR": {
-        "buy": 4.0088194026859085,
-        "sell": 4.0088194026859085
-      },
-      "GBP": {
-        "buy": 4.793863854266538,
-        "sell": 4.793863854266538
-      },
-      "EGP": {
-        "buy": 0.06958554847329307,
-        "sell": 0.06958554847329307
-      },
-      "AED": {
-        "buy": 1.0211062665291577,
-        "sell": 1.0211062665291577
-      },
-      "KWD": {
-        "buy": 12.049789731169191,
-        "sell": 12.049789731169191
-      },
-      "BHD": {
-        "buy": 9.97307270370001,
-        "sell": 9.97307270370001
-      },
-      "QAR": {
-        "buy": 1.0302162423892776,
-        "sell": 1.0302162423892776
-      },
-      "JOD": {
-        "buy": 5.289046384936796,
-        "sell": 5.289046384936796
-      },
-      "INR": {
-        "buy": 0.040415471042315,
-        "sell": 0.040415471042315
-      },
-      "PKR": {
-        "buy": 0.013540411357697048,
-        "sell": 0.013540411357697048
-      },
-      "AUD": {
-        "buy": 2.440631635467259,
-        "sell": 2.440631635467259
-      },
-      "LYD": {
-        "buy": 0.5734273754229027,
-        "sell": 0.5734273754229027
-      },
-      "TRY": {
-        "buy": 0.07271933970839545,
-        "sell": 0.07271933970839545
-      },
-      "CHF": {
-        "buy": 4.335761359694763,
-        "sell": 4.335761359694763
       }
     }
   }

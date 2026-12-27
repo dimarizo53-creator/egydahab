@@ -64,8 +64,8 @@
       "sell": 173.94
     },
     "LYD": {
-      "buy": 8.241305422778968,
-      "sell": 8.241305422778968
+      "buy": 8.241984669908515,
+      "sell": 8.241984669908515
     },
     "QAR": {
       "buy": 13.662,
@@ -76,8 +76,8 @@
       "sell": 14.379
     },
     "TRY": {
-      "buy": 1.0448556531915116,
-      "sell": 1.0448556531915116
+      "buy": 1.044724662815115,
+      "sell": 1.044724662815115
     }
   },
   "currencySources": {
@@ -96,11 +96,11 @@
     "SAR": "nbe",
     "TRY": "frankfurter"
   },
-  "goldSilverUpdatedAt": "2026-12-26T23:09:14.840Z",
-  "currenciesUpdatedAt": "2026-12-26T23:09:15.690Z",
+  "goldSilverUpdatedAt": "2026-12-27T02:29:58.199Z",
+  "currenciesUpdatedAt": "2026-12-27T02:29:59.868Z",
   "goldSilverStatus": "live",
   "currenciesStatus": "live",
-  "lastRunAt": "2026-12-26T23:09:16.818Z",
+  "lastRunAt": "2026-12-27T02:30:01.202Z",
   "note": "Seed data confirmed directly from market.isagha.com/prices/eg and egrates.com/en/banks/4 (National Bank of Egypt rates) on 2026-07-22. Switched currency source from CBE (blocked by their firewall, confirmed unusable) to NBE via egrates.com (verified real, working). Will be overwritten by the first GitHub Actions run.",
   "previousGold": {
     "k18": {
@@ -214,24 +214,24 @@
         "sell": 3.7499531255859297
       },
       "EUR": {
-        "buy": 4.0094623311014,
-        "sell": 4.0094623311014
+        "buy": 4.0105879521937915,
+        "sell": 4.0105879521937915
       },
       "GBP": {
-        "buy": 4.794783275795934,
-        "sell": 4.794783275795934
+        "buy": 4.794553387351968,
+        "sell": 4.794553387351968
       },
       "EGP": {
-        "buy": 0.06958700114818551,
-        "sell": 0.06958700114818551
+        "buy": 0.06958506426180684,
+        "sell": 0.06958506426180684
       },
       "AED": {
         "buy": 1.0211062665291577,
         "sell": 1.0211062665291577
       },
       "KWD": {
-        "buy": 12.0515323523386,
-        "sell": 12.0515323523386
+        "buy": 12.051241880475784,
+        "sell": 12.051241880475784
       },
       "BHD": {
         "buy": 9.97307270370001,
@@ -246,28 +246,28 @@
         "sell": 5.289046384936796
       },
       "INR": {
-        "buy": 0.040415471042315,
-        "sell": 0.040415471042315
+        "buy": 0.040412204485754694,
+        "sell": 0.040412204485754694
       },
       "PKR": {
         "buy": 0.013541144768378718,
         "sell": 0.013541144768378718
       },
       "AUD": {
-        "buy": 2.4412274491614383,
-        "sell": 2.4412274491614383
+        "buy": 2.441883180308654,
+        "sell": 2.441883180308654
       },
       "LYD": {
         "buy": 0.5734931467568962,
         "sell": 0.5734931467568962
       },
       "TRY": {
-        "buy": 0.07270876504162577,
-        "sell": 0.07270876504162577
+        "buy": 0.07269713645979485,
+        "sell": 0.07269713645979485
       },
       "CHF": {
-        "buy": 4.337077677061196,
-        "sell": 4.337077677061196
+        "buy": 4.337453914552158,
+        "sell": 4.337453914552158
       }
     },
     "currencySources": {
@@ -287,7 +287,7 @@
       "TRY": "frankfurter",
       "CHF": "frankfurter"
     },
-    "currenciesUpdatedAt": "2026-12-26T23:09:16.566Z",
+    "currenciesUpdatedAt": "2026-12-27T02:30:00.893Z",
     "currenciesStatus": "live",
     "silver": {
       "s999": {
